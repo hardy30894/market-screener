@@ -1,42 +1,42 @@
-# Daily Sector Report — 2026-12-30
-_Generated 2026-12-30 23:37 UTC. Regime: **NEUTRAL** (+1/6). Not investment advice._
+# Daily Sector Report — 2026-12-31
+_Generated 2026-12-31 20:25 UTC. Regime: **NEUTRAL** (+1/6). Not investment advice._
 
 ## TL;DR
-- **Top setups:** ANET, EXTR, GRMN, RAL, CSCO
+- **Top setups:** ANET, EXTR, RAL, CSCO, MSI
 - 🎯 **PRIMED\*** (coiled near highs): none today
-- ⚠ **Exit signals:** MU (EXIT), WDC (TRIM), STX (TRIM), NVDA (EXIT), AMD (TRIM), MRVL (EXIT), COHR (TRIM), LITE (EXIT), CIEN (EXIT), ALAB (EXIT), CRDO (EXIT), NOK (TRIM), GDDY (TRIM), NOW (EXIT), CRM (EXIT), MRAM (EXIT), AMPX (TRIM), ALMU (EXIT)
+- ⚠ **Exit signals:** MU (EXIT), STX (TRIM), NVDA (EXIT), AMD (TRIM), MRVL (EXIT), COHR (TRIM), LITE (EXIT), CIEN (EXIT), ALAB (EXIT), CRDO (EXIT), NOK (TRIM), GDDY (TRIM), NOW (EXIT), CRM (EXIT), MRAM (EXIT), AMPX (TRIM), ALMU (EXIT)
 - 📅 **Earnings ≤14d (strong names):** none
 
 ## Top setups (large-cap)
 ```
-ticker signal         theme   cap         verdict setup  score  ext  near_high  mom  eps_rev earn_in
-  ANET  WATCH      hardware  mega          primed         94.7 21.2       0.96 0.98     1.00     40d
-  GRMN  WATCH comms/optical large early (fundies)         93.0  2.0       0.51 0.94     1.00     48d
-  MPWR   PASS         semis large        extended         92.9  6.4       0.00 1.00     1.00     35d
-   HPE   PASS comms/optical large        extended         89.5  2.0       0.00 1.00     0.75     61d
-  CSCO  WATCH comms/optical  mega          primed         89.4 25.7       1.00 0.84     0.96     41d
-   APH   PASS      hardware large        extended         88.8  0.7       0.19 0.74     0.75     27d
-     P   PASS      hardware large        extended         87.0 19.9       0.24 1.00     0.61     55d
-   TXN   PASS         semis  mega        extended         86.7 -0.6       0.15 1.00     0.67     26d
-   AMD   PASS         semis  mega        extended         86.3 -1.8       0.00 1.00     0.91     33d
-   MSI  WATCH comms/optical large          primed         84.4  8.3       1.00 0.93     0.67     40d
-  NXPI   PASS         semis large           watch         82.4  3.9       0.00 0.74      NaN     32d
-  COHR   PASS comms/optical large    broken trend         80.5  5.3       0.00 0.92     1.00     34d
+ticker signal         theme   cap      verdict setup  score  ext  near_high  mom  eps_rev earn_in
+  ANET  WATCH      hardware  mega       primed         95.1 18.2       0.83 1.00     1.00     40d
+  MPWR   PASS         semis large     extended         92.9  4.0       0.00 1.00     1.00     35d
+  CSCO  WATCH comms/optical  mega       primed         89.4 22.6       0.87 0.84     0.96     41d
+   HPE   PASS comms/optical large     extended         88.3  0.9       0.00 1.00     0.75     61d
+     P   PASS      hardware large     extended         87.0 17.6       0.14 1.00     0.61     55d
+   TXN   PASS         semis  mega     extended         86.7 -2.1       0.07 1.00     0.67     26d
+   AMD   PASS         semis  mega     extended         86.1 -2.9       0.00 1.00     0.91     33d
+   MSI  WATCH comms/optical large       primed         85.2  6.2       0.90 0.97     0.67     40d
+  NXPI   PASS         semis large        watch         82.0  1.6       0.00 0.73      NaN     32d
+  COHR   PASS comms/optical large broken trend         79.4  3.6       0.00 0.91     1.00     34d
+   TEL   PASS      hardware large     extended         74.4 -1.2       0.07 0.45     1.00     19d
+  KEYS   PASS comms/optical large broken trend         73.3 -1.6       0.00 0.97     0.90     54d
 ```
 
 ## Top setups (small/mid)
 ```
-ticker signal         theme   cap      verdict setup  score  ext  near_high  mom  eps_rev earn_in
-  SLAB    M&A         semis   mid   M&A target        100.0  0.2       0.91 1.00     1.00     34d
-  EXTR  WATCH comms/optical   mid       primed         94.2 31.2       1.00 1.00     1.00     27d
-   RAL  WATCH      hardware   mid       primed         92.3 12.0       0.87 0.91     1.00     56d
-  QMCO   PASS       quantum small        watch         91.2 39.3       0.00 1.00      NaN     40d
-  AGLT   PASS      hardware   mid        watch         82.9 33.4       0.00  NaN      NaN       -
-  LFUS   PASS      hardware   mid broken trend         82.7  1.5       0.00 1.00     0.75     27d
-   VNT  WATCH comms/optical   mid       primed         82.4  4.6       0.64 0.73     1.00     42d
-  VIAV   PASS comms/optical   mid broken trend         82.2  3.6       0.00 1.00     1.00     34d
-  SYNA   PASS         semis   mid        watch         81.7 -0.4       0.00 1.00      NaN     35d
-  ALGM   PASS         semis   mid broken trend         76.8  1.9       0.00 0.67     0.90     28d
+ticker signal         theme   cap         verdict setup  score  ext  near_high  mom  eps_rev earn_in
+  EXTR  WATCH comms/optical   mid          primed         94.2 26.1       0.80 1.00      1.0     26d
+   RAL  WATCH      hardware   mid          primed         93.3  9.6       0.76 0.96      1.0     56d
+  CRCT   PASS      hardware   mid           watch         92.6 15.8       0.70 1.00      NaN     61d
+  QMCO   PASS       quantum small           watch         90.1 38.9       0.00 1.00      NaN     40d
+  AGLT   PASS      hardware   mid           watch         82.9 37.8       0.00  NaN      NaN       -
+   VNT  WATCH comms/optical   mid early (fundies)         82.7  3.1       0.58 0.74      1.0     41d
+  SYNA   PASS         semis   mid           watch         81.7 -0.4       0.00 1.00      NaN     35d
+  VIAV   PASS comms/optical   mid    broken trend         81.4  1.8       0.00 1.00      1.0     34d
+  ALGM   PASS         semis   mid    broken trend         75.4  0.6       0.00 0.70      0.9     27d
+  SANM   PASS      hardware   mid    broken trend         74.5  4.1       0.00 0.59      1.0     32d
 ```
 
 ## 📅 Earnings watch
@@ -44,109 +44,104 @@ _No strong names reporting in the window._
 
 ## 🎯 Coiled watch (volatility squeeze; PRIMED\* = bullseye)
 ```
-ticker          theme         verdict  score  squeeze  near_high  eps_rev
-  GRMN  comms/optical early (fundies)   93.0     0.76       0.51     1.00
-  QMCO        quantum           watch   91.2     1.00       0.00      NaN
-   HPE  comms/optical        extended   89.5     1.00       0.00     0.75
-   APH       hardware        extended   88.8     0.74       0.19     0.75
-     P       hardware        extended   87.0     0.69       0.24     0.61
-  LFUS       hardware    broken trend   82.7     0.81       0.00     0.75
-  VIAV  comms/optical    broken trend   82.2     1.00       0.00     1.00
-  SYNA          semis           watch   81.7     1.00       0.00      NaN
-  COHR  comms/optical    broken trend   80.5     0.65       0.00     1.00
-   TEL       hardware        extended   80.5     0.52       0.23     1.00
-    KN       hardware    broken trend   76.5     0.62       0.00      NaN
-   VSH       hardware    broken trend   75.4     0.83       0.00     1.00
-  SANM       hardware    broken trend   75.3     1.00       0.00     1.00
-  KEYS  comms/optical    broken trend   73.2     0.60       0.00     0.90
-  POWI          semis    broken trend   71.6     0.50       0.00      NaN
-  SITM         timing    broken trend   70.5     0.91       0.00     1.00
-  LITE  comms/optical    broken trend   69.4     1.00       0.00     1.00
-  SIMO          semis    broken trend   68.8     1.00       0.00     1.00
-   VRT dc-power-cooli    broken trend   68.7     0.91       0.00     0.96
-   MXL          semis    broken trend   67.4     1.00       0.00     1.00
-   ASX          semis    broken trend   66.2     0.76       0.00      NaN
-  DELL       hardware    broken trend   64.7     1.00       0.00     0.86
-  RMBS          semis      recovering   63.9     0.86       0.00     0.86
-   ESE  comms/optical    broken trend   62.6     1.00       0.00     1.00
-   WDC       hardware    broken trend   62.5     0.84       0.00     0.00
-  VICR       hardware    broken trend   62.1     1.00       0.00     1.00
-  MRVL          semis    broken trend   61.8     1.00       0.00     1.00
-  ONTO      equipment    broken trend   61.1     1.00       0.00     1.00
-   NOK  comms/optical    broken trend   60.4     1.00       0.00      NaN
-  ACLS      equipment    broken trend   59.9     0.59       0.00     1.00
-   GLW       hardware    broken trend   59.3     1.00       0.00     0.94
-  AEHR           test    broken trend   58.8     1.00       0.00      NaN
-  ALAB   connectivity    broken trend   58.8     1.00       0.00     0.95
-  TTMI       hardware    broken trend   58.2     1.00       0.00     1.00
-   ARM          semis    broken trend   57.2     1.00       0.00     0.62
-  FORM      equipment    broken trend   57.1     1.00       0.00      NaN
-  KLIC      equipment    broken trend   56.7     1.00       0.00      NaN
-  CGNX  comms/optical    broken trend   56.1     1.00       0.00     0.50
-   STX       hardware    broken trend   56.0     1.00       0.00     0.00
- KXIAY          semis    broken trend   54.8     1.00       0.00      NaN
-    ST  comms/optical    broken trend   54.6     0.59       0.00     0.33
-  AMAT      equipment    broken trend   53.5     0.78       0.00     0.80
-  IONQ        quantum      recovering   53.3     0.55       0.00     0.67
-  IPGP      equipment    broken trend   52.6     1.00       0.00     0.71
-  SNDK       hardware    broken trend   51.8     1.00       0.00     0.31
-  AAOI  comms/optical    broken trend   51.3     1.00       0.00      NaN
-  CIEN  comms/optical    broken trend   51.1     0.95       0.00      NaN
-  VSAT  comms/optical    broken trend   51.1     0.50       0.00      NaN
-   BDC  comms/optical    broken trend   47.9     0.55       0.00     0.40
-  INTC          semis    broken trend   47.6     1.00       0.00     0.05
-  LRCX      equipment    broken trend   47.4     1.00       0.00     0.50
-  CRDO   connectivity    broken trend   46.3     1.00       0.00     0.75
-  CAMT      equipment    broken trend   45.8     1.00       0.00     0.86
-  OLED       hardware    broken trend   42.7     0.53       0.00      NaN
-  CRUS          semis    broken trend   40.6     1.00       0.00     0.20
-  QCOM          semis    broken trend   34.5     1.00       0.00     0.26
-  INFQ        quantum      recovering   33.6     0.79       0.00     0.00
-  AMKR      equipment    broken trend   32.4     1.00       0.00      NaN
-  HIVE  crypto/ai-hpc    broken trend   19.9     0.96       0.00      NaN
-  ENPH          solar    broken trend   11.2     1.00       0.00     0.00
-  QBTS       hardware    broken trend    9.5     0.94       0.00     0.33
+ticker          theme      verdict  score  squeeze  near_high  eps_rev
+  QMCO        quantum        watch   90.1     1.00       0.00      NaN
+   HPE  comms/optical     extended   88.3     1.00       0.00     0.75
+     P       hardware     extended   87.0     0.73       0.14     0.61
+  SYNA          semis        watch   81.7     1.00       0.00      NaN
+  VIAV  comms/optical broken trend   81.4     1.00       0.00     1.00
+  COHR  comms/optical broken trend   79.4     0.59       0.00     1.00
+  SANM       hardware broken trend   74.5     0.89       0.00     1.00
+   TEL       hardware     extended   74.4     0.51       0.07     1.00
+   VSH       hardware broken trend   73.5     1.00       0.00     1.00
+  KEYS  comms/optical broken trend   73.3     0.59       0.00     0.90
+   APH       hardware broken trend   69.5     0.72       0.07     0.75
+  LITE  comms/optical broken trend   69.2     1.00       0.00     1.00
+   VRT dc-power-cooli broken trend   68.9     0.79       0.00     0.96
+  POWI          semis broken trend   67.9     0.57       0.00      NaN
+  COHU      equipment broken trend   67.7     1.00       0.00     1.00
+   MXL          semis broken trend   67.4     1.00       0.00     1.00
+  AXTI      equipment broken trend   67.4     1.00       0.00     1.00
+   WDC       hardware   recovering   66.0     1.00       0.00     0.00
+   ASX          semis broken trend   65.6     0.87       0.00      NaN
+  DELL       hardware broken trend   64.6     1.00       0.00     0.86
+  VICR       hardware broken trend   64.1     1.00       0.00     1.00
+  UCTT      equipment broken trend   64.0     1.00       0.00     0.83
+  RMBS          semis   recovering   63.9     0.91       0.00     0.86
+  SITM         timing broken trend   62.7     0.83       0.00     1.00
+  MRVL          semis broken trend   62.2     1.00       0.00     1.00
+  ERIC  comms/optical broken trend   61.7     0.91       0.00      NaN
+  ONTO      equipment broken trend   60.7     1.00       0.00     1.00
+   NOK  comms/optical broken trend   59.8     1.00       0.00      NaN
+   STX       hardware broken trend   59.2     1.00       0.00     0.00
+   GLW       hardware broken trend   59.1     1.00       0.00     0.94
+  MCHP          semis broken trend   59.0     0.67       0.00     0.33
+  AEHR      equipment broken trend   58.8     1.00       0.00      NaN
+  ALAB   connectivity broken trend   58.3     1.00       0.00     0.95
+  TTMI       hardware broken trend   58.1     1.00       0.00     1.00
+  SMTC          semis broken trend   57.7     1.00       0.00     0.83
+  FORM      equipment broken trend   57.7     1.00       0.00      NaN
+   ARM          semis broken trend   56.7     1.00       0.00     0.62
+  KLIC      equipment broken trend   56.3     1.00       0.00      NaN
+  CGNX  comms/optical broken trend   55.3     1.00       0.00     0.50
+  OUST       hardware broken trend   54.9     1.00       0.00      NaN
+ KXIAY          semis broken trend   54.8     1.00       0.00      NaN
+    ST  comms/optical broken trend   53.4     0.60       0.00     0.33
+  AMAT      equipment broken trend   52.9     0.81       0.00     0.80
+   RUN          solar   recovering   52.2     0.53       0.00     0.25
+  AAOI  comms/optical broken trend   51.8     1.00       0.00      NaN
+  SNDK       hardware broken trend   51.8     1.00       0.00     0.31
+  CIEN  comms/optical broken trend   50.8     1.00       0.00      NaN
+  VSAT  comms/optical broken trend   50.5     0.59       0.00      NaN
+  INTC          semis broken trend   47.6     1.00       0.00     0.05
+  LRCX      equipment broken trend   47.1     1.00       0.00     0.50
+  ACMR      equipment broken trend   46.8     1.00       0.00     0.67
+  CRDO   connectivity broken trend   45.8     1.00       0.00     0.75
+  CAMT      equipment broken trend   45.4     1.00       0.00     0.86
+  NVTS          semis broken trend   40.6     1.00       0.00     0.00
+  QCOM          semis broken trend   34.2     1.00       0.00     0.26
+  AMKR      equipment broken trend   30.7     1.00       0.00      NaN
+  QUBT        quantum broken trend   25.4     0.61       0.00      NaN
+  INFQ        quantum broken trend   24.4     0.82       0.00     0.00
+  HIVE  crypto/ai-hpc broken trend   19.6     0.99       0.00      NaN
+  ASTS  comms/optical broken trend   17.8     1.00       0.00     0.00
+  ENPH          solar broken trend   11.6     1.00       0.00     0.00
+  QBTS       hardware broken trend   10.7     1.00       0.00     0.33
 ```
 
 ## 🌐 Market-wide PRIMED★ (all sectors)
-```
-ticker  cap  score  near_high  mom  eps_rev  squeeze earn_in
-  CRWD mega   93.5       0.84  1.0     0.94     0.72     61d
-```
-
-_Coiled near their highs with rising estimates, scanned across the whole US market (not just tech). A setup, not a buy; verify each name._
+_No PRIMED★ across the market today._
 
 ## ⚠ Exit signals (your holdings)
 ```
 ticker action  price   stop  to_stop_%                                                                                                       signals
-    MU   EXIT 698.22 720.98       -3.3                        downtrend (below 50d & 200d); estimates being cut; lagging market; below trailing stop
-   WDC   TRIM 352.82 321.77        8.8                                                               below 200d; estimates being cut; lagging market
-   STX   TRIM 606.58 526.46       13.2                                                               below 200d; estimates being cut; lagging market
-  NVDA   EXIT 136.67 138.74       -1.5                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
-   AMD   TRIM 473.05 431.31        8.8                                                                                     below 50d; lagging market
-  MRVL   EXIT 157.96 148.28        6.1                                                                  downtrend (below 50d & 200d); lagging market
-  COHR   TRIM 244.52 235.27        3.8                                                                                    below 200d; lagging market
-  LITE   EXIT 620.41 589.17        5.0                                                                  downtrend (below 50d & 200d); lagging market
-  CIEN   EXIT 261.11 251.49        3.7                                                                  downtrend (below 50d & 200d); lagging market
-  ALAB   EXIT 195.03 192.77        1.2                                                                  downtrend (below 50d & 200d); lagging market
-  CRDO   EXIT  88.23 103.88      -17.7                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
-   NOK   TRIM   8.26   7.61        7.9                                                                                    below 200d; lagging market
-  GDDY   TRIM 105.48  95.19        9.8                                                                              below 50d; 12m momentum negative
-   NOW   EXIT  81.02  83.02       -2.5 downtrend (below 50d & 200d); 12m momentum negative; estimates being cut; lagging market; below trailing stop
-   CRM   EXIT 152.95 178.19      -16.5                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
-  MRAM   EXIT  11.53  11.45        0.7                                                                  downtrend (below 50d & 200d); lagging market
-  AMPX   TRIM   7.89   7.51        4.8                                                               below 200d; estimates being cut; lagging market
-  ALMU   EXIT   4.59   5.23      -14.0                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
+    MU   EXIT 683.03 725.77       -6.3                        downtrend (below 50d & 200d); estimates being cut; lagging market; below trailing stop
+   STX   TRIM 600.99 531.45       11.6                                                               below 200d; estimates being cut; lagging market
+  NVDA   EXIT 135.07 139.26       -3.1                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
+   AMD   TRIM 466.34 431.05        7.6                                                                                     below 50d; lagging market
+  MRVL   EXIT 155.75 148.67        4.5                                                                  downtrend (below 50d & 200d); lagging market
+  COHR   TRIM 240.65 237.24        1.4                                                                                    below 200d; lagging market
+  LITE   EXIT 609.59 592.23        2.8                                                                  downtrend (below 50d & 200d); lagging market
+  CIEN   EXIT 255.27 253.17        0.8                                                                  downtrend (below 50d & 200d); lagging market
+  ALAB   EXIT 193.10 193.74       -0.3                                             downtrend (below 50d & 200d); lagging market; below trailing stop
+  CRDO   EXIT  87.64 104.64      -19.4                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
+   NOK   TRIM   8.15   7.64        6.2                                                                                    below 200d; lagging market
+  GDDY   TRIM 105.65  95.47        9.6                                                                              below 50d; 12m momentum negative
+   NOW   EXIT  80.90  82.24       -1.7 downtrend (below 50d & 200d); 12m momentum negative; estimates being cut; lagging market; below trailing stop
+   CRM   EXIT 152.55 177.09      -16.1                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
+  MRAM   EXIT  11.64  11.52        1.0                                                                  downtrend (below 50d & 200d); lagging market
+  AMPX   TRIM   7.91   7.60        4.0                                                               below 200d; estimates being cut; lagging market
+  ALMU   EXIT   4.42   5.34      -20.8                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
 ```
 
 ## Market regime
 ```
-  SPX trend                         SPY BELOW 200d (-0.6%)  risk-off
-  Breadth (RSP-SPY 50d)                      +5.0%  risk-on
-  Credit (HYG/IEF 50d)                       -0.8%  neutral
-  Volatility (VIX)                            16.8  risk-on
-  Yield curve (10y-3mo)                    +0.75pp  risk-on
-  Semis leadership (SOXX-SPY 63d)           -24.0%  risk-off
+  SPX trend                         SPY BELOW 200d (-1.5%)  risk-off
+  Breadth (RSP-SPY 50d)                      +4.9%  risk-on
+  Credit (HYG/IEF 50d)                       -0.6%  neutral
+  Volatility (VIX)                            18.1  risk-on
+  Yield curve (10y-3mo)                    +0.89pp  risk-on
+  Semis leadership (SOXX-SPY 63d)           -25.1%  risk-off
 ```
 
 ---
@@ -156,140 +151,139 @@ _Everything below is the complete data behind the summary above._
 
 ### Full screen — CORE (large-cap)
 ```
-ticker signal          theme   cap         verdict deal     flag setup  score   ext earn_in  next_earn  to_resist  to_support  cov  mcap_$B   price  rev_accel  margin_exp  eps_rev  surprise  near_high  mom  trend  rel_str  squeeze  vol_dry
-  ANET  WATCH       hardware  mega          primed                       94.7  21.2     40d 2027-02-09        1.8        20.9 1.00    294.7  233.24        1.0         0.3     1.00      1.00       0.96 0.98    1.0     1.00     0.00      0.4
-  GRMN  WATCH  comms/optical large early (fundies)                       93.0   2.0     48d 2027-02-17        3.1         7.2 1.00     55.5  287.82        0.5         1.0     1.00      1.00       0.51 0.94    1.0     1.00     0.76      0.4
-  MPWR   PASS          semis large        extended                       92.9   6.4     35d 2027-02-04       10.0         9.0 1.00     68.6 1405.98        1.0         1.0     1.00      0.78       0.00 1.00    0.7     1.00     0.00      1.0
-   HPE   PASS  comms/optical large        extended                       89.5   2.0     61d 2027-03-02       48.3        16.9 1.00     64.9   49.44        1.0         1.0     0.75      1.00       0.00 1.00    1.0     0.62     1.00      1.0
-  CSCO  WATCH  comms/optical  mega          primed      blue-sky         89.4  25.7     41d 2027-02-10       -1.5        26.8 1.00    541.6  137.38        1.0         0.3     0.96      0.78       1.00 0.84    1.0     1.00     0.00      0.4
-   APH   PASS       hardware large        extended                       88.8   0.7     27d 2027-01-27       15.4         9.8 1.00    192.0   77.75        1.0         1.0     0.75      0.97       0.19 0.74    1.0     0.98     0.74      0.4
-     P   PASS       hardware large        extended                       87.0  19.9     55d 2027-02-24       13.2        25.9 1.00     46.6  139.17        1.0         0.3     0.61      1.00       0.24 1.00    1.0     1.00     0.69      1.0
-   TXN   PASS          semis  mega        extended                       86.7  -0.6     26d 2027-01-26       10.5         9.9 1.00    262.3  287.08        1.0         1.0     0.67      0.90       0.15 1.00    0.7     1.00     0.00      0.4
-   AMD   PASS          semis  mega        extended                       86.3  -1.8     33d 2027-02-02       39.2        14.9 1.00    782.9  473.05        1.0         1.0     0.91      0.87       0.00 1.00    0.7     0.62     0.34      1.0
-   MSI  WATCH  comms/optical large          primed      blue-sky         84.4   8.3     40d 2027-02-09        0.1         7.1 1.00     94.8  573.65        0.5         1.0     0.67      0.79       1.00 0.93    1.0     1.00     0.25      1.0
-  NXPI   PASS          semis large           watch                       82.4   3.9     32d 2027-02-01        7.4         9.8 0.79     67.1  266.30        0.5         1.0      NaN      0.60       0.00 0.74    1.0     1.00     0.00      1.0
-  COHR   PASS  comms/optical large    broken trend                       80.5   5.3     34d 2027-02-03       39.6        10.6 1.00     48.2  244.52        1.0         1.0     1.00      0.80       0.00 0.92    0.4     0.62     0.65      1.0
-   TEL   PASS       hardware large        extended                       80.5   1.6     20d 2027-01-20        5.7         8.5 1.00     62.1  216.72        0.5         1.0     1.00      0.61       0.23 0.47    1.0     1.00     0.52      0.4
-  KEYS   PASS  comms/optical large    broken trend                       73.2  -0.5     54d 2027-02-23       30.1         6.7 1.00     51.0  299.63        1.0         1.0     0.90      0.84       0.00 0.96    0.0     0.71     0.60      1.0
-   ADI   PASS          semis large    broken trend                       71.9  -4.6     48d 2027-02-17       21.9         8.9 1.00    171.1  354.56        1.0         1.0     0.85      0.73       0.00 0.86    0.0     0.90     0.09      1.0
-  SITM   PASS         timing large    broken trend                       70.5   1.6     34d 2027-02-03       61.3        15.3 1.00     13.7  151.20        1.0         0.3     1.00      1.00       0.00 0.77    0.4     0.37     0.91      1.0
-  ASML   PASS      equipment  mega    broken trend                       70.5  -3.8     27d 2027-01-27       36.5         8.9 1.00    527.1 1367.67        1.0         1.0     1.00      0.99       0.00 0.75    0.0     0.60     0.42      1.0
-  LITE   PASS  comms/optical large    broken trend                       69.4  -2.1     33d 2027-02-02       84.2        15.5 1.00     56.3  620.41        1.0         1.0     1.00      0.91       0.00 1.00    0.0     0.19     1.00      1.0
-   VRT   PASS dc-power-cooli large    broken trend                       68.7  -6.8     41d 2027-02-10       42.0         8.0 1.00     69.5  180.58        1.0         1.0     0.96      1.00       0.00 0.73    0.0     0.54     0.91      1.0
-   ASX   PASS          semis large    broken trend                       66.2 -10.5     35d 2027-02-04       56.2         6.0 0.79     67.6   30.63        1.0         1.0      NaN      1.00       0.00 1.00    0.0     0.42     0.76      1.0
-   STM   PASS          semis large    broken trend                       65.2   0.6     28d 2027-01-28       33.6        11.1 1.00     39.5   44.28        0.5         1.0     0.62      0.01       0.00 1.00    0.4     0.78     0.35      1.0
-  DELL   PASS       hardware  mega    broken trend                       64.7  -1.1     56d 2027-02-25       65.4        17.9 1.00    224.1  359.36        1.0         0.3     0.86      1.00       0.00 1.00    0.0     0.36     1.00      1.0
-   TSM   PASS          semis  mega    broken trend                       64.2  -7.9     14d 2027-01-14       41.9         7.1 1.00   1770.6  341.38        1.0         1.0     0.83      0.58       0.00 0.77    0.0     0.57     0.13      1.0
-  AVGO   PASS          semis  mega           watch                       63.4  15.3     62d 2027-03-03        3.0        23.7 1.00   1883.4  393.69        1.0         0.3     0.40      0.61       0.00 0.48    0.7     1.00     0.00      0.4
-   WDC   PASS       hardware large    broken trend                       62.5   8.4     28d 2027-01-28       21.9        18.1 1.00    132.1  352.82        1.0         1.0     0.00      1.00       0.00 1.00    0.4     0.61     0.84      1.0
-  MRVL   PASS          semis large    broken trend                       61.8  -5.6     63d 2027-03-04       90.7        12.0 1.00    142.1  157.96        1.0         0.3     1.00      0.54       0.00 1.00    0.0     0.18     1.00      1.0
-   NOK   PASS  comms/optical large    broken trend                       60.4   2.5     28d 2027-01-28       33.1        10.4 0.79     46.7    8.26        0.5         0.3      NaN      1.00       0.00 0.75    0.4     0.70     1.00      1.0
-  MCHP   PASS          semis large    broken trend                       60.1   1.3     35d 2027-02-04       24.3        14.1 1.00     35.9   65.90        1.0         1.0     0.33      0.68       0.00 0.52    0.4     0.82     0.49      0.4
-   GLW   PASS       hardware large    broken trend                       59.3  -7.2     27d 2027-01-27       63.0         5.6 1.00     90.0  104.44        0.5         1.0     0.94      0.67       0.00 0.84    0.0     0.34     1.00      1.0
-  ALAB   PASS   connectivity large    broken trend                       58.8 -11.3     40d 2027-02-09      106.0        10.6 1.00     34.1  195.03        1.0         0.3     0.95      1.00       0.00 0.82    0.0     0.07     1.00      1.0
-   ARM   PASS          semis large    broken trend                       57.2  -5.0     34d 2027-02-03       75.9        15.2 1.00    187.7  175.40        1.0         0.3     0.62      0.97       0.00 1.00    0.0     0.20     1.00      0.4
-   STX   PASS       hardware large    broken trend                       56.0   7.3     26d 2027-01-26       42.2        18.7 1.00    139.2  606.58        1.0         1.0     0.00      0.67       0.00 1.00    0.4     0.31     1.00      1.0
-  KLAC   PASS      equipment large    broken trend                       55.0  -6.0     28d 2027-01-28       51.0         3.4 1.00    178.9  137.29        1.0         1.0     0.50      0.68       0.00 0.73    0.0     0.42     0.45      1.0
- KXIAY   PASS          semis large    broken trend                       54.8 -11.3       -        NaN      121.3         5.6 0.72     86.3    5.40        1.0         1.0      NaN       NaN       0.00 1.00    0.0     0.00     1.00      1.0
-  NVDA   PASS          semis  mega    broken trend                       53.7 -15.9     55d 2027-02-24       77.8        13.5 1.00   3280.1  136.67        1.0         1.0     0.91      0.91       0.00 0.34    0.0     0.19     0.07      0.4
-  SKHY   PASS          semis  mega    broken trend                       53.6 -11.4     27d 2027-01-27       65.3         0.7 0.79    818.6  116.08        1.0         1.0     1.00      0.00       0.00  NaN    0.0     0.20      NaN      1.0
-  AMAT   PASS      equipment  mega    broken trend                       53.5 -15.0     42d 2027-02-11       87.3         0.9 1.00    229.2  291.13        1.0         0.3     0.80      0.63       0.00 0.84    0.0     0.08     0.78      0.4
-  IONQ  WATCH        quantum large      recovering                       53.3  13.5     55d 2027-02-24       33.8        20.6 1.00     15.7   33.92        1.0         0.3     0.67      1.00       0.00 0.12    0.4     0.63     0.55      0.4
-    MU   PASS          semis  mega    broken trend                       52.7  -8.7     83d 2027-03-24       55.9         6.4 1.00    789.4  698.22        1.0         1.0     0.20      0.69       0.00 1.00    0.0     0.29     0.28      0.4
-  SNDK   PASS       hardware large    broken trend                       51.8 -21.1     41d 2027-02-10      153.3         4.0 1.00     97.4   85.55        1.0         1.0     0.31      0.83       0.00 1.00    0.0     0.00     1.00      1.0
-  CIEN   PASS  comms/optical large    broken trend                       51.1  -7.2     70d 2027-03-11       74.2        12.9 0.79     37.0  261.11        1.0         1.0      NaN      0.05       0.00 0.74    0.0     0.43     0.95      1.0
-  INTC   PASS          semis  mega    broken trend                       47.6  -9.9     28d 2027-01-28      108.9         9.4 1.00    300.7   56.57        1.0         1.0     0.05      1.00       0.00 1.00    0.0     0.00     1.00      1.0
-  LRCX   PASS      equipment  mega    broken trend                       47.4 -15.1     27d 2027-01-27       97.0         2.6 1.00    219.7  175.84        1.0         1.0     0.50      0.55       0.00 0.70    0.0     0.00     1.00      0.4
-  CRDO   PASS   connectivity large    broken trend                       46.3 -26.4     62d 2027-03-03      156.8         5.3 1.00     16.7   88.23        1.0         1.0     0.75      0.80       0.00 0.31    0.0     0.00     1.00      1.0
-  QCOM   PASS          semis large    broken trend                       34.5  -3.4     34d 2027-02-03       15.1         9.1 1.00    171.6  160.38        0.0         0.3     0.26      0.52       0.00 0.50    0.0     0.92     1.00      1.0
+ticker signal          theme   cap      verdict deal flag setup  score   ext earn_in  next_earn  to_resist  to_support  cov  mcap_$B   price  rev_accel  margin_exp  eps_rev  surprise  near_high  mom  trend  rel_str  squeeze  vol_dry
+  ANET  WATCH       hardware  mega       primed                   95.1  18.2     40d 2027-02-09        4.2        19.3 1.00    288.9  228.68        1.0         0.3     1.00      1.00       0.83 1.00    1.0     1.00     0.00      1.0
+  MPWR   PASS          semis large     extended                   92.9   4.0     35d 2027-02-04       12.3         7.1 1.00     67.2 1377.20        1.0         1.0     1.00      0.78       0.00 1.00    0.7     1.00     0.00      1.0
+  CSCO  WATCH  comms/optical  mega       primed                   89.4  22.6     41d 2027-02-10        4.0        22.1 1.00    530.8  134.64        1.0         0.3     0.96      0.78       0.87 0.84    1.0     1.00     0.00      0.4
+   HPE   PASS  comms/optical large     extended                   88.3   0.9     61d 2027-03-02       50.3        15.8 1.00     64.1   48.77        1.0         1.0     0.75      1.00       0.00 1.00    1.0     0.54     1.00      1.0
+     P   PASS       hardware large     extended                   87.0  17.6     55d 2027-02-24       15.2        24.6 1.00     45.8  136.78        1.0         0.3     0.61      1.00       0.14 1.00    1.0     1.00     0.73      1.0
+   TXN   PASS          semis  mega     extended                   86.7  -2.1     26d 2027-01-26       12.1         8.5 1.00    258.5  282.88        1.0         1.0     0.67      0.90       0.07 1.00    0.7     1.00     0.00      1.0
+   AMD   PASS          semis  mega     extended                   86.1  -2.9     33d 2027-02-02       39.1        13.6 1.00    771.8  466.34        1.0         1.0     0.91      0.87       0.00 1.00    0.7     0.61     0.46      1.0
+   MSI  WATCH  comms/optical large       primed                   85.2   6.2     40d 2027-02-09        2.1         5.6 1.00     93.4  564.71        0.5         1.0     0.67      0.79       0.90 0.97    1.0     1.00     0.07      1.0
+  NXPI   PASS          semis large        watch                   82.0   1.6     32d 2027-02-01        9.6         7.9 0.79     65.8  260.89        0.5         1.0      NaN      0.60       0.00 0.73    1.0     1.00     0.00      1.0
+  COHR   PASS  comms/optical large broken trend                   79.4   3.6     34d 2027-02-03       40.6         9.1 1.00     47.4  240.65        1.0         1.0     1.00      0.80       0.00 0.91    0.4     0.56     0.59      1.0
+   TEL   PASS       hardware large     extended                   74.4  -1.2     19d 2027-01-20        8.7         6.0 1.00     60.4  210.79        0.5         1.0     1.00      0.61       0.07 0.45    0.7     1.00     0.51      1.0
+  KEYS   PASS  comms/optical large broken trend                   73.3  -1.6     54d 2027-02-23       30.5         5.4 1.00     50.4  295.67        1.0         1.0     0.90      0.84       0.00 0.97    0.0     0.69     0.59      1.0
+   ADI   PASS          semis large broken trend                   70.5  -5.7     47d 2027-02-17       23.6         7.7 1.00    168.8  349.75        1.0         1.0     0.85      0.73       0.00 0.81    0.0     0.87     0.19      1.0
+  ASML   PASS      equipment  mega broken trend                   70.0  -4.4     26d 2027-01-27       35.9         8.0 1.00    521.8 1353.94        1.0         1.0     1.00      0.99       0.00 0.73    0.0     0.59     0.35      1.0
+   APH   PASS       hardware large broken trend                   69.5  -1.3     26d 2027-01-27       15.7         7.8 1.00    188.0   76.13        1.0         1.0     0.75      0.97       0.07 0.72    0.0     0.96     0.72      1.0
+  LITE   PASS  comms/optical large broken trend                   69.2  -3.2     32d 2027-02-02       87.5        14.0 1.00     55.3  609.59        1.0         1.0     1.00      0.91       0.00 1.00    0.0     0.17     1.00      1.0
+   VRT   PASS dc-power-cooli large broken trend                   68.9  -8.3     40d 2027-02-10       43.8         6.2 1.00     68.2  177.09        1.0         1.0     0.96      1.00       0.00 0.75    0.0     0.53     0.79      1.0
+   WDC  WATCH       hardware large   recovering                   66.0   6.8     28d 2027-01-28       17.7        16.9 1.00    130.1  347.57        1.0         1.0     0.00      1.00       0.00 1.00    0.4     0.86     1.00      1.0
+   ASX   PASS          semis large broken trend                   65.6 -10.1     34d 2027-02-04       56.4         5.8 0.79     67.5   30.58        1.0         1.0      NaN      1.00       0.00 1.00    0.0     0.38     0.87      1.0
+  DELL   PASS       hardware  mega broken trend                   64.6  -0.9     56d 2027-02-25       66.0        17.6 1.00    223.3  358.05        1.0         0.3     0.86      1.00       0.00 1.00    0.0     0.36     1.00      1.0
+   STM   PASS          semis large broken trend                   64.1   0.3     27d 2027-01-28       28.0        10.8 1.00     39.4   44.15        0.5         1.0     0.62      0.01       0.00 1.00    0.4     0.70     0.48      1.0
+  AVGO   PASS          semis  mega        watch                   63.5  13.5     62d 2027-03-03        4.4        22.8 1.00   1859.5  388.69        1.0         0.3     0.40      0.61       0.00 0.49    0.7     1.00     0.00      0.4
+   TSM   PASS          semis  mega broken trend                   63.3  -8.1     13d 2027-01-14       39.8         6.5 1.00   1759.4  339.23        1.0         1.0     0.83      0.58       0.00 0.73    0.0     0.57     0.24      1.0
+  SITM   PASS         timing large broken trend                   62.7  -0.1     34d 2027-02-03       56.0        13.6 1.00     13.4  148.24        1.0         0.3     1.00      1.00       0.00 0.78    0.0     0.34     0.83      1.0
+  MRVL   PASS          semis large broken trend                   62.2  -5.9     63d 2027-03-04       84.3        10.8 1.00    140.1  155.75        1.0         0.3     1.00      0.54       0.00 1.00    0.0     0.20     1.00      1.0
+  ERIC   PASS  comms/optical large broken trend                   61.7   0.3     21d 2027-01-22        6.7         7.5 0.79     34.0   10.51        0.5         0.3      NaN      1.00       0.00 0.60    0.4     1.00     0.91      1.0
+   NOK   PASS  comms/optical large broken trend                   59.8   1.3     27d 2027-01-28       32.1         9.1 0.79     46.1    8.15        0.5         0.3      NaN      1.00       0.00 0.73    0.4     0.69     1.00      1.0
+   STX   PASS       hardware large broken trend                   59.2   6.6     26d 2027-01-26       34.7        17.9 1.00    138.0  600.99        1.0         1.0     0.00      0.67       0.00 1.00    0.4     0.54     1.00      1.0
+   GLW   PASS       hardware large broken trend                   59.1  -8.6     26d 2027-01-27       61.8         3.6 1.00     88.1  102.27        0.5         1.0     0.94      0.67       0.00 0.83    0.0     0.33     1.00      1.0
+  MCHP   PASS          semis large broken trend                   59.0   0.1     35d 2027-02-04       24.2        12.8 1.00     35.3   64.87        1.0         1.0     0.33      0.68       0.00 0.50    0.4     0.78     0.67      0.4
+  ALAB   PASS   connectivity large broken trend                   58.3 -11.5     40d 2027-02-09      101.0         9.7 1.00     33.7  193.10        1.0         0.3     0.95      1.00       0.00 0.75    0.0     0.15     1.00      1.0
+   ARM   PASS          semis large broken trend                   56.7  -6.7     34d 2027-02-03       75.4        13.2 1.00    183.4  171.40        1.0         0.3     0.62      0.97       0.00 1.00    0.0     0.16     1.00      1.0
+ KXIAY   PASS          semis large broken trend                   54.8 -10.3       -        NaN      115.5         5.7 0.72     86.5    5.41        1.0         1.0      NaN       NaN       0.00 1.00    0.0     0.00     1.00      1.0
+  SKHY   PASS          semis  mega broken trend                   54.4 -11.6     27d 2027-01-27       57.1         1.1 0.79    813.2  115.32        1.0         1.0     1.00      0.00       0.00  NaN    0.0     0.25      NaN      1.0
+  KLAC   PASS      equipment large broken trend                   54.3  -7.8     28d 2027-01-28       50.5         1.1 1.00    174.8  134.12        1.0         1.0     0.50      0.68       0.00 0.72    0.0     0.39     0.42      1.0
+  IONQ  WATCH        quantum large   recovering                   54.1   9.8     55d 2027-02-24       29.1        15.2 1.00     15.2   32.83        1.0         0.3     0.67      1.00       0.00 0.14    0.4     0.65     0.49      0.4
+  NVDA   PASS          semis  mega broken trend                   53.7 -16.0     55d 2027-02-24       76.7        12.4 1.00   3241.6  135.07        1.0         1.0     0.91      0.91       0.00 0.32    0.0     0.22     0.13      1.0
+    MU   PASS          semis  mega broken trend                   53.6 -10.2     82d 2027-03-24       59.4         4.3 1.00    772.2  682.95        1.0         1.0     0.20      0.69       0.00 1.00    0.0     0.36     0.31      0.4
+  AMAT   PASS      equipment  mega broken trend                   52.9 -15.7     42d 2027-02-11       82.9         1.1 1.00    225.6  286.56        1.0         0.3     0.80      0.63       0.00 0.80    0.0     0.10     0.81      1.0
+  SNDK   PASS       hardware large broken trend                   51.8 -21.1     41d 2027-02-10      157.5         2.4 1.00     95.8   84.12        1.0         1.0     0.31      0.83       0.00 1.00    0.0     0.00     1.00      1.0
+  CIEN   PASS  comms/optical large broken trend                   50.8  -8.8     69d 2027-03-11       78.1        10.9 0.79     36.2  255.27        1.0         1.0      NaN      0.05       0.00 0.75    0.0     0.40     1.00      1.0
+  INTC   PASS          semis  mega broken trend                   47.6 -10.7     28d 2027-01-28      108.0         7.5 1.00    294.6   55.43        1.0         1.0     0.05      1.00       0.00 1.00    0.0     0.00     1.00      1.0
+  LRCX   PASS      equipment  mega broken trend                   47.1 -15.9     27d 2027-01-27       91.8         1.2 1.00    215.7  172.70        1.0         1.0     0.50      0.55       0.00 0.67    0.0     0.01     1.00      1.0
+  CRDO   PASS   connectivity large broken trend                   45.8 -25.8     62d 2027-03-03      157.1         4.7 1.00     16.6   87.64        1.0         1.0     0.75      0.80       0.00 0.29    0.0     0.00     1.00      1.0
+  QCOM   PASS          semis large broken trend                   34.2  -4.8     34d 2027-02-03       17.1         7.5 1.00    168.7  157.65        0.0         0.3     0.26      0.52       0.00 0.49    0.0     0.91     1.00      1.0
 ```
 
 ### Full screen — EARLY (small/mid)
 ```
-ticker signal         theme   cap         verdict           deal     flag setup  score   ext earn_in  next_earn  to_resist  to_support  cov  mcap_$B  price  rev_accel  margin_exp  eps_rev  surprise  near_high  mom  trend  rel_str  squeeze  vol_dry
-  SLAB    M&A         semis   mid      M&A target TXN $231 H1'27                 100.0   0.2     34d 2027-02-03        1.3         0.7 1.00      7.4 223.10        1.0         1.0     1.00      1.00       0.91 1.00    1.0     1.00     0.40      0.4
-  EXTR  WATCH comms/optical   mid          primed                blue-sky         94.2  31.2     27d 2027-01-27       -2.1        23.7 1.00      4.7  35.48        0.5         1.0     1.00      1.00       1.00 1.00    1.0     1.00     0.00      0.4
-   RAL  WATCH      hardware   mid          primed                                 92.3  12.0     56d 2027-02-25        3.1        13.1 1.00      8.8  79.51        0.5         1.0     1.00      1.00       0.87 0.91    1.0     1.00     0.02      0.4
-  QMCO   PASS       quantum small           watch                                 91.2  39.3     40d 2027-02-09       54.2        43.0 0.79      0.9  22.96        1.0         1.0      NaN      1.00       0.00 1.00    1.0     0.50     1.00      0.4
-  AGLT   PASS      hardware   mid           watch                                 82.9  33.4       -        NaN       37.4        40.2 0.33      3.2  13.30        NaN         NaN      NaN       NaN       0.00  NaN    0.7     1.00     0.00      0.9
-  LFUS   PASS      hardware   mid    broken trend                                 82.7   1.5     27d 2027-01-27       17.9         7.3 1.00      9.9 387.82        1.0         1.0     0.75      1.00       0.00 1.00    0.4     0.93     0.81      1.0
-   VNT  WATCH comms/optical   mid          primed                                 82.4   4.6     42d 2027-02-11        7.0         6.3 1.00      5.8  43.78        0.0         1.0     1.00      0.96       0.64 0.73    1.0     1.00     0.00      0.4
-  VIAV   PASS comms/optical   mid    broken trend                                 82.2   3.6     34d 2027-02-03       48.0        11.3 1.00      8.0  32.56        1.0         1.0     1.00      1.00       0.00 1.00    0.4     0.52     1.00      1.0
-  SYNA   PASS         semis   mid           watch                                 81.7  -0.4     35d 2027-02-04        3.5         1.6 0.79      4.6 116.61        0.5         1.0      NaN      0.55       0.00 1.00    0.7     1.00     1.00      1.0
-  ALGM   PASS         semis   mid    broken trend                                 76.8   1.9     28d 2027-01-28       24.7        11.8 1.00      5.9  31.50        1.0         1.0     0.90      0.82       0.00 0.67    0.4     0.87     0.05      1.0
-    KN   PASS      hardware   mid    broken trend                                 76.5   1.5     35d 2027-02-04       18.4         8.7 0.79      2.9  33.76        1.0         0.3      NaN      0.81       0.00 1.00    0.4     0.91     0.62      0.4
-    PI  WATCH         semis   mid early (fundies)                                 76.3   9.3     35d 2027-02-04       10.5        16.8 1.00      6.1 196.91        0.5         1.0     0.62      1.00       0.45 0.52    1.0     1.00     0.00      0.4
-   VSH   PASS      hardware   mid    broken trend                                 75.4  -0.4     34d 2027-02-03       48.4        11.5 1.00      3.9  25.51        1.0         1.0     1.00      1.00       0.00 1.00    0.0     0.57     0.83      1.0
-  SANM   PASS      hardware   mid    broken trend                                 75.3   7.2     32d 2027-02-01       33.4        16.2 1.00      9.1 171.99        1.0         1.0     1.00      1.00       0.00 0.59    0.4     0.64     1.00      1.0
-  POWI   PASS         semis   mid    broken trend                                 71.6   2.9     35d 2027-02-04       20.4        14.8 0.79      2.5  45.19        0.5         1.0      NaN      1.00       0.00 0.80    0.4     0.91     0.50      0.4
-  IQMX   PASS      hardware   mid           watch                                 71.1  40.4       -        NaN       21.8        40.1 0.65      2.6  13.13        1.0         NaN      NaN       NaN       0.42 0.37    0.7     1.00     0.00      0.9
-  SIMO   PASS         semis   mid    broken trend                                 68.8  -8.8     33d 2027-02-02       92.4         6.9 1.00      5.2 152.81        1.0         1.0     1.00      1.00       0.00 1.00    0.0     0.10     1.00      1.0
-   MXL   PASS         semis   mid    broken trend                                 67.4 -15.7     28d 2027-01-28      153.4         8.2 1.00      4.1  44.65        1.0         1.0     1.00      1.00       0.00 1.00    0.0     0.00     1.00      1.0
-  RMBS  WATCH         semis   mid      recovering                                 63.9  10.7     32d 2027-02-01       24.1        19.0 1.00      9.9  92.63        1.0         0.3     0.86      0.83       0.00 0.34    0.4     0.86     0.86      1.0
-   ESE   PASS comms/optical   mid    broken trend                                 62.6  -3.4     35d 2027-02-04       24.2         4.0 1.00      6.9 221.10        0.5         1.0     1.00      0.64       0.00 0.67    0.0     0.75     1.00      0.4
-  VICR   PASS      hardware   mid    broken trend                                 62.1 -19.1     47d 2027-02-16      151.2         2.7 1.00      5.7 123.23        1.0         1.0     1.00      0.86       0.00 0.79    0.0     0.00     1.00      1.0
-  ONTO   PASS     equipment   mid    broken trend                                 61.1 -10.8     49d 2027-02-18       95.2         2.5 1.00      8.3 168.72        1.0         1.0     1.00      0.80       0.00 0.74    0.0     0.04     1.00      1.0
-  ACLS   PASS     equipment   mid    broken trend                                 59.9  -7.0     47d 2027-02-16       51.9         2.1 1.00      2.9  95.31        0.5         0.3     1.00      1.00       0.00 0.85    0.0     0.45     0.59      1.0
-  AEHR   PASS          test small    broken trend                                 58.8 -13.2     35d 2027-02-04      136.8         8.7 0.79      1.5  45.57        1.0         1.0      NaN      1.00       0.00 1.00    0.0     0.00     1.00      1.0
-  ARQQ   PASS       quantum small           watch                                 58.7  38.9    140d 2027-05-20       32.0        42.5 0.53      0.5  22.73        NaN         NaN      NaN       NaN       0.00 0.21    0.7     1.00     0.00      0.9
-  NOVT   PASS comms/optical   mid           watch                                 58.3   8.5     54d 2027-02-23        9.3        16.9 1.00      5.3 140.98        1.0         0.3     0.00      0.93       0.00 0.53    0.7     1.00     0.12      0.4
-  TTMI   PASS      hardware   mid    broken trend                                 58.2  -6.4     34d 2027-02-03      103.6        13.4 1.00      7.1  67.00        1.0         1.0     1.00      1.00       0.00 0.54    0.0     0.03     1.00      1.0
-  FORM   PASS     equipment   mid    broken trend                                 57.1 -15.3     34d 2027-02-03      108.8         0.9 0.79      5.6  71.07        1.0         1.0      NaN      1.00       0.00 0.93    0.0     0.00     1.00      1.0
-  KLIC   PASS     equipment   mid    broken trend                                 56.7 -15.3     34d 2027-02-03       85.5         0.8 0.79      2.9  54.60        1.0         1.0      NaN      0.81       0.00 0.90    0.0     0.13     1.00      1.0
-  CGNX   PASS comms/optical   mid    broken trend                                 56.1  -5.3     41d 2027-02-10       38.8         5.3 1.00      8.1  47.90        0.5         1.0     0.50      0.60       0.00 0.95    0.0     0.63     1.00      0.4
-    ST   PASS comms/optical   mid    broken trend                                 54.6  -4.6     49d 2027-02-18       19.2         5.2 1.00      5.4  36.95        0.5         1.0     0.33      1.00       0.00 0.74    0.0     0.89     0.59      0.4
-  IPGP   PASS     equipment   mid    broken trend                                 52.6  -8.3     42d 2027-02-11       36.1         1.2 1.00      2.6  62.27        0.5         1.0     0.71      1.00       0.00 0.48    0.0     0.56     1.00      0.4
-  AAOI   PASS comms/optical   mid    broken trend                                 51.3 -36.0     56d 2027-02-25      335.7         2.6 0.79      2.7  30.10        1.0         1.0      NaN      1.00       0.00 0.72    0.0     0.00     1.00      1.0
-  VSAT   PASS comms/optical   mid    broken trend                                 51.1 -10.5     35d 2027-02-04       35.9         2.2 0.79      8.3  59.83        0.5         0.3      NaN      0.00       0.00 1.00    0.0     0.83     0.50      1.0
-   BDC   PASS comms/optical   mid    broken trend                                 47.9  -1.7     35d 2027-02-04       13.9         5.5 1.00      4.0 101.61        1.0         0.3     0.40      0.50       0.00 0.40    0.0     1.00     0.55      0.4
-  CAMT   PASS     equipment   mid    broken trend                                 45.8 -22.2     49d 2027-02-18      111.3         1.1 1.00      3.6  77.84        1.0         0.3     0.86      0.51       0.00 0.51    0.0     0.00     1.00      0.4
-  OLED   PASS      hardware   mid    broken trend                                 42.7  -9.8     49d 2027-02-18       29.4         4.1 0.79      3.3  73.49        0.5         0.3      NaN      1.00       0.00 0.24    0.0     1.00     0.53      0.4
-  CRUS   PASS         semis   mid    broken trend                                 40.6  -6.2     33d 2027-02-02       18.2         3.0 1.00      5.3 105.49        0.0         1.0     0.20      1.00       0.00 0.47    0.0     0.90     1.00      1.0
-  INFQ  WATCH       quantum   mid      recovering                                 33.6   4.1     90d 2027-03-31       46.6        12.7 0.79      2.0   9.00        1.0         0.3     0.00      0.00       0.00  NaN    0.4     0.39     0.79      0.4
-  AMKR   PASS     equipment   mid    broken trend                                 32.4 -13.2     39d 2027-02-08       86.4         3.0 0.79      7.4  29.83        0.5         1.0      NaN      0.34       0.00 0.42    0.0     0.12     1.00      1.0
-  QUBT   PASS       quantum small    broken trend                                 23.6  -7.6     60d 2027-03-01       57.7         6.5 0.79      1.2   5.30        1.0         0.3      NaN      0.10       0.00 0.01    0.0     0.28     0.48      0.4
-  HIVE   PASS crypto/ai-hpc small    broken trend                                 19.9  -7.1     46d 2027-02-15      103.4        19.7 0.79      0.4   1.47        1.0         0.3      NaN      0.00       0.00 0.10    0.0     0.00     0.96      0.4
-  RGTI   PASS      hardware   mid    broken trend                                 17.5  -1.0     63d 2027-03-04       50.6         9.2 1.00      3.6  10.47        0.0         1.0     0.25      0.00       0.00 0.00    0.0     0.38     0.29      0.4
-  ENPH   PASS         solar   mid    broken trend                                 11.2 -11.0     33d 2027-02-02       58.6         9.8 1.00      2.9  21.63        0.0         0.3     0.00      0.00       0.00 0.20    0.0     0.35     1.00      1.0
-  QBTS   PASS      hardware   mid    broken trend                                  9.5  -7.9     56d 2027-02-25       84.6         3.9 1.00      3.3   8.81        0.0         0.3     0.33      0.00       0.00 0.00    0.0     0.03     0.94      0.4
+ticker signal         theme   cap         verdict deal flag setup  score   ext earn_in  next_earn  to_resist  to_support  cov  mcap_$B  price  rev_accel  margin_exp  eps_rev  surprise  near_high  mom  trend  rel_str  squeeze  vol_dry
+  EXTR  WATCH comms/optical   mid          primed                   94.2  26.1     26d 2027-01-27        4.2        20.0 1.00      4.5  34.39        0.5         1.0     1.00      1.00       0.80 1.00    1.0     1.00     0.00      0.4
+   RAL  WATCH      hardware   mid          primed                   93.3   9.6     56d 2027-02-25        5.0        11.6 1.00      8.7  78.08        0.5         1.0     1.00      1.00       0.76 0.96    1.0     1.00     0.18      0.4
+  CRCT   PASS      hardware   mid           watch                   92.6  15.8     61d 2027-03-02        6.3        13.8 0.79      2.1  10.14        0.5         1.0      NaN      1.00       0.70 1.00    1.0     1.00     0.00      0.4
+  QMCO   PASS       quantum small           watch                   90.1  38.9     40d 2027-02-09       45.1        43.1 0.79      0.9  23.01        1.0         1.0      NaN      1.00       0.00 1.00    1.0     0.44     1.00      0.4
+  AGLT   PASS      hardware   mid           watch                   82.9  37.8       -        NaN       32.0        42.5 0.33      3.4  13.84        NaN         NaN      NaN       NaN       0.00  NaN    0.7     1.00     0.00      0.9
+   VNT  WATCH comms/optical   mid early (fundies)                   82.7   3.1     41d 2027-02-11        8.0         5.3 1.00      5.8  43.35        0.0         1.0     1.00      0.96       0.58 0.74    1.0     1.00     0.00      0.4
+  SYNA   PASS         semis   mid           watch                   81.7  -0.4     35d 2027-02-04        3.5         1.5 0.79      4.6 116.57        0.5         1.0      NaN      0.55       0.00 1.00    0.7     1.00     1.00      1.0
+  VIAV   PASS comms/optical   mid    broken trend                   81.4   1.8     34d 2027-02-03       47.7         9.6 1.00      7.9  31.94        1.0         1.0     1.00      1.00       0.00 1.00    0.4     0.47     1.00      1.0
+  ALGM   PASS         semis   mid    broken trend                   75.4   0.6     27d 2027-01-28       22.2        10.5 1.00      5.8  31.07        1.0         1.0     0.90      0.82       0.00 0.70    0.4     0.73     0.22      1.0
+  SANM   PASS      hardware   mid    broken trend                   74.5   4.1     32d 2027-02-01       34.9        13.6 1.00      8.8 166.91        1.0         1.0     1.00      1.00       0.00 0.59    0.4     0.59     0.89      1.0
+  LASR   PASS         semis   mid    broken trend                   74.2   1.2     56d 2027-02-25       19.5         6.8 1.00      2.3  39.56        0.5         1.0     1.00      1.00       0.00 0.58    0.4     1.00     0.00      1.0
+   VSH   PASS      hardware   mid    broken trend                   73.5  -0.9     33d 2027-02-03       46.0        10.9 1.00      3.9  25.33        1.0         1.0     1.00      1.00       0.00 1.00    0.0     0.43     1.00      1.0
+  POWI   PASS         semis   mid    broken trend                   67.9   0.6     35d 2027-02-04       18.5        12.7 0.79      2.5  44.13        0.5         1.0      NaN      1.00       0.00 0.73    0.4     0.81     0.57      0.4
+  COHU   PASS     equipment small    broken trend                   67.7 -14.2     42d 2027-02-11       97.0         0.6 1.00      1.7  36.79        1.0         1.0     1.00      1.00       0.00 1.00    0.0     0.02     1.00      1.0
+   MXL   PASS         semis   mid    broken trend                   67.4 -17.4     28d 2027-01-28      161.3         5.3 1.00      3.9  43.29        1.0         1.0     1.00      1.00       0.00 1.00    0.0     0.00     1.00      1.0
+  AXTI   PASS     equipment   mid    broken trend                   67.4 -24.1     49d 2027-02-18      170.3         1.5 1.00      2.0  30.79        1.0         1.0     1.00      1.00       0.00 1.00    0.0     0.00     1.00      1.0
+  ARQQ   PASS       quantum small           watch                   64.4  41.8    139d 2027-05-20       28.1        44.2 0.53      0.6  23.44        NaN         NaN      NaN       NaN       0.00 0.36    0.7     1.00     0.00      0.4
+  VICR   PASS      hardware   mid    broken trend                   64.1 -18.9     46d 2027-02-16      139.8         2.1 1.00      5.6 122.11        1.0         1.0     1.00      0.86       0.00 0.88    0.0     0.00     1.00      1.0
+  UCTT   PASS     equipment small    broken trend                   64.0 -16.7     54d 2027-02-23      114.2         4.5 1.00      1.6  34.33        1.0         1.0     0.83      1.00       0.00 1.00    0.0     0.00     1.00      1.0
+  RMBS  WATCH         semis   mid      recovering                   63.9  10.5     32d 2027-02-01       21.4        18.9 1.00      9.9  92.45        1.0         0.3     0.86      0.83       0.00 0.35    0.4     0.83     0.91      1.0
+  ONTO   PASS     equipment   mid    broken trend                   60.7 -13.0     49d 2027-02-18       87.3         1.3 1.00      8.0 163.60        1.0         1.0     1.00      0.80       0.00 0.73    0.0     0.02     1.00      1.0
+  AEHR   PASS     equipment small    broken trend                   58.8 -14.7     35d 2027-02-04      113.6         6.5 0.79      1.5  44.48        1.0         1.0      NaN      1.00       0.00 1.00    0.0     0.00     1.00      1.0
+  NOVT   PASS comms/optical   mid           watch                   58.7   8.3     53d 2027-02-23        9.5        16.8 1.00      5.3 140.84        1.0         0.3     0.00      0.93       0.00 0.55    0.7     1.00     0.23      1.0
+  TTMI   PASS      hardware   mid    broken trend                   58.1  -7.6     33d 2027-02-03       97.9        11.6 1.00      6.9  65.62        1.0         1.0     1.00      1.00       0.00 0.54    0.0     0.01     1.00      1.0
+  SMTC   PASS         semis   mid    broken trend                   57.7  -5.7     73d 2027-03-15       84.9         8.8 1.00     10.0 106.55        1.0         0.3     0.83      0.67       0.00 0.95    0.0     0.14     1.00      1.0
+  FORM   PASS     equipment   mid    broken trend                   57.7 -16.5     34d 2027-02-03      107.0         0.7 0.79      5.4  69.39        1.0         1.0      NaN      1.00       0.00 0.96    0.0     0.00     1.00      1.0
+  KLIC   PASS     equipment   mid    broken trend                   56.3 -15.3     34d 2027-02-03       77.6         1.2 0.79      2.9  54.17        1.0         1.0      NaN      0.81       0.00 0.89    0.0     0.12     1.00      1.0
+  CGNX   PASS comms/optical   mid    broken trend                   55.3  -5.7     41d 2027-02-10       36.4         4.6 1.00      8.0  47.55        0.5         1.0     0.50      0.60       0.00 0.93    0.0     0.60     1.00      1.0
+  OUST   PASS      hardware small    broken trend                   54.9 -11.2     60d 2027-03-01       62.4         6.7 0.79      2.0  26.79        1.0         1.0      NaN      0.00       0.00 1.00    0.0     0.28     1.00      1.0
+    ST   PASS comms/optical   mid    broken trend                   53.4  -5.9     49d 2027-02-18       18.0         3.6 1.00      5.3  36.33        0.5         1.0     0.33      1.00       0.00 0.70    0.0     0.86     0.60      0.4
+   RUN  WATCH         solar small      recovering                   52.2   3.8     56d 2027-02-25       31.8        17.4 1.00      2.0   8.06        1.0         1.0     0.25      1.00       0.00 0.00    0.4     1.00     0.53      1.0
+  AAOI   PASS comms/optical   mid    broken trend                   51.8 -36.3     56d 2027-02-25      335.6         1.7 0.79      2.7  29.36        1.0         1.0      NaN      1.00       0.00 0.73    0.0     0.00     1.00      1.0
+  VSAT   PASS comms/optical   mid    broken trend                   50.5 -12.6     35d 2027-02-04       39.4         1.2 0.79      8.1  58.34        0.5         0.3      NaN      0.00       0.00 1.00    0.0     0.80     0.59      1.0
+  ACMR   PASS     equipment   mid    broken trend                   46.8 -20.3     55d 2027-02-25      114.3         1.4 1.00      2.4  34.52        1.0         0.3     0.67      0.81       0.00 0.64    0.0     0.00     1.00      1.0
+  CAMT   PASS     equipment   mid    broken trend                   45.4 -23.4     48d 2027-02-18      106.6         1.3 1.00      3.5  75.82        1.0         0.3     0.86      0.51       0.00 0.48    0.0     0.00     1.00      1.0
+  NVTS   PASS         semis small    broken trend                   40.6 -16.7     53d 2027-02-22       79.0         1.6 1.00      1.8   6.55        1.0         1.0     0.00      1.00       0.00 0.66    0.0     0.09     1.00      1.0
+  AMKR   PASS     equipment   mid    broken trend                   30.7 -14.4     39d 2027-02-08       80.0         1.2 0.79      7.2  29.21        0.5         1.0      NaN      0.34       0.00 0.38    0.0     0.08     1.00      1.0
+  QUBT   PASS       quantum small    broken trend                   25.4  -9.9     60d 2027-03-01       50.5         3.7 0.79      1.2   5.14        1.0         0.3      NaN      0.10       0.00 0.04    0.0     0.34     0.61      0.4
+  INFQ   PASS       quantum small    broken trend                   24.4  -1.0     89d 2027-03-31       44.0         4.0 0.79      1.9   8.56        1.0         0.3     0.00      0.00       0.00  NaN    0.0     0.40     0.82      1.0
+  HIVE   PASS crypto/ai-hpc small    broken trend                   19.6 -10.6     46d 2027-02-15      102.8        16.0 0.72      0.4   1.40        1.0         NaN      NaN      0.00       0.00 0.12    0.0     0.00     0.99      0.4
+  ASTS   PASS comms/optical   mid    broken trend                   17.8 -18.8     60d 2027-03-01      148.6        12.3 1.00      7.7  24.80        1.0         0.3     0.00      0.59       0.00 0.00    0.0     0.00     1.00      0.4
+  RGTI   PASS      hardware   mid    broken trend                   17.8  -5.7     63d 2027-03-04       49.8         1.8 1.00      3.4   9.94        0.0         1.0     0.25      0.00       0.00 0.00    0.0     0.40     0.31      0.4
+  ENPH   PASS         solar   mid    broken trend                   11.6 -10.6     33d 2027-02-02       59.2         9.4 1.00      2.9  21.55        0.0         0.3     0.00      0.00       0.00 0.20    0.0     0.38     1.00      1.0
+  QBTS   PASS      hardware   mid    broken trend                   10.7 -10.8     55d 2027-02-25       82.7         1.5 1.00      3.2   8.48        0.0         0.3     0.33      0.00       0.00 0.00    0.0     0.11     1.00      0.4
 ```
 
 ### Full position monitor
 ```
 ticker action  price   stop  to_stop_%                                                                                                       signals
-    MU   EXIT 698.22 720.98       -3.3                        downtrend (below 50d & 200d); estimates being cut; lagging market; below trailing stop
-   WDC   TRIM 352.82 321.77        8.8                                                               below 200d; estimates being cut; lagging market
-   STX   TRIM 606.58 526.46       13.2                                                               below 200d; estimates being cut; lagging market
-  RMBS   HOLD  92.63  84.30        9.0                                                                         12m momentum negative; lagging market
-  NVDA   EXIT 136.67 138.74       -1.5                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
-   AMD   TRIM 473.05 431.31        8.8                                                                                     below 50d; lagging market
-  AVGO   HOLD 393.69 356.52        9.4                                                                                           estimates being cut
-  MRVL   EXIT 157.96 148.28        6.1                                                                  downtrend (below 50d & 200d); lagging market
-  COHR   TRIM 244.52 235.27        3.8                                                                                    below 200d; lagging market
-  LITE   EXIT 620.41 589.17        5.0                                                                  downtrend (below 50d & 200d); lagging market
-  CIEN   EXIT 261.11 251.49        3.7                                                                  downtrend (below 50d & 200d); lagging market
-  ALAB   EXIT 195.03 192.77        1.2                                                                  downtrend (below 50d & 200d); lagging market
-  CRDO   EXIT  88.23 103.88      -17.7                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
-   NOK   TRIM   8.26   7.61        7.9                                                                                    below 200d; lagging market
-  GDDY   TRIM 105.48  95.19        9.8                                                                              below 50d; 12m momentum negative
-   NOW   EXIT  81.02  83.02       -2.5 downtrend (below 50d & 200d); 12m momentum negative; estimates being cut; lagging market; below trailing stop
-    ZS   HOLD 304.39 266.28       12.5                                                                                                         clean
-   CRM   EXIT 152.95 178.19      -16.5                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
-  SNOW   HOLD 306.89 273.55       10.9                                                                                                lagging market
-  TSLA   HOLD 387.54 384.11        0.9                                                                                         12m momentum negative
-  MRAM   EXIT  11.53  11.45        0.7                                                                  downtrend (below 50d & 200d); lagging market
-  AMPX   TRIM   7.89   7.51        4.8                                                               below 200d; estimates being cut; lagging market
-  ALMU   EXIT   4.59   5.23      -14.0                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
+    MU   EXIT 683.03 725.77       -6.3                        downtrend (below 50d & 200d); estimates being cut; lagging market; below trailing stop
+   WDC   HOLD 347.57 324.69        6.6                                                                           estimates being cut; lagging market
+   STX   TRIM 600.99 531.45       11.6                                                               below 200d; estimates being cut; lagging market
+  RMBS   HOLD  92.45  84.61        8.5                                                                                                lagging market
+  NVDA   EXIT 135.07 139.26       -3.1                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
+   AMD   TRIM 466.34 431.05        7.6                                                                                     below 50d; lagging market
+  AVGO   HOLD 388.69 357.76        8.0                                                                                           estimates being cut
+  MRVL   EXIT 155.75 148.67        4.5                                                                  downtrend (below 50d & 200d); lagging market
+  COHR   TRIM 240.65 237.24        1.4                                                                                    below 200d; lagging market
+  LITE   EXIT 609.59 592.23        2.8                                                                  downtrend (below 50d & 200d); lagging market
+  CIEN   EXIT 255.27 253.17        0.8                                                                  downtrend (below 50d & 200d); lagging market
+  ALAB   EXIT 193.10 193.74       -0.3                                             downtrend (below 50d & 200d); lagging market; below trailing stop
+  CRDO   EXIT  87.64 104.64      -19.4                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
+   NOK   TRIM   8.15   7.64        6.2                                                                                    below 200d; lagging market
+  GDDY   TRIM 105.65  95.47        9.6                                                                              below 50d; 12m momentum negative
+   NOW   EXIT  80.90  82.24       -1.7 downtrend (below 50d & 200d); 12m momentum negative; estimates being cut; lagging market; below trailing stop
+    ZS   HOLD 301.59 267.34       11.4                                                                                                         clean
+   CRM   EXIT 152.55 177.09      -16.1                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
+  SNOW   HOLD 313.22 274.90       12.2                                                                                                lagging market
+  TSLA   HOLD 391.22 385.33        1.5                                                                                         12m momentum negative
+  MRAM   EXIT  11.64  11.52        1.0                                                                  downtrend (below 50d & 200d); lagging market
+  AMPX   TRIM   7.91   7.60        4.0                                                               below 200d; estimates being cut; lagging market
+  ALMU   EXIT   4.42   5.34      -20.8                      downtrend (below 50d & 200d); 12m momentum negative; lagging market; below trailing stop
 ```
 
 ### Regime detail
 ```
-  SPX trend                         SPY BELOW 200d (-0.6%)   risk-off  (-1)
-  Breadth (RSP-SPY 50d)                      +5.0%    risk-on  (+1)
-  Credit (HYG/IEF 50d)                       -0.8%    neutral  (+0)
-  Volatility (VIX)                            16.8    risk-on  (+1)
-  Yield curve (10y-3mo)                    +0.75pp    risk-on  (+1)
-  Semis leadership (SOXX-SPY 63d)           -24.0%   risk-off  (-1)
+  SPX trend                         SPY BELOW 200d (-1.5%)   risk-off  (-1)
+  Breadth (RSP-SPY 50d)                      +4.9%    risk-on  (+1)
+  Credit (HYG/IEF 50d)                       -0.6%    neutral  (+0)
+  Volatility (VIX)                            18.1    risk-on  (+1)
+  Yield curve (10y-3mo)                    +0.89pp    risk-on  (+1)
+  Semis leadership (SOXX-SPY 63d)           -25.1%   risk-off  (-1)
 
   caveats:
    - SPX trend: below 200d historically precedes most drawdowns, but whipsaws
